@@ -1,0 +1,5 @@
+google_drive_folder_id: "your_drive_folder_id"
+timezone: "Asia/Kolkata"
+output_paths:
+  district_csvs: "district_csvs/"
+  all_events: "all_events.csv"
